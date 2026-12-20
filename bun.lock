@@ -1,0 +1,32 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "bio-tools",
+      "dependencies": {
+        "@bldrs-ai/voxgrid": "github:bldrs-ai/voxgrid#main",
+        "biovox-vxa": "github:bldrs-ai/biovox-vxa#main",
+        "three": "^0.170.0",
+      },
+      "devDependencies": {
+        "@playwright/test": "1.56.1",
+      },
+    },
+  },
+  "packages": {
+    "@bldrs-ai/voxgrid": ["@bldrs-ai/voxgrid@github:bldrs-ai/voxgrid#aba233d", {}, "bldrs-ai-voxgrid-aba233d", "sha512-8LkVasd/Fa5w+Rn7E9NX82Y+u8Y8agcuUjRN3WWtAFGYZVrKcYv5RdtIv74gJqBofgxDETAn51ddhTGcMxJT+Q=="],
+
+    "@playwright/test": ["@playwright/test@1.56.1", "", { "dependencies": { "playwright": "1.56.1" }, "bin": { "playwright": "cli.js" } }, "sha512-vSMYtL/zOcFpvJCW71Q/OEGQb7KYBPAdKh35WNSkaZA75JlAO8ED8UN6GUNTm3drWomcbcqRPFqQbLae8yBTdg=="],
+
+    "biovox-vxa": ["biovox-vxa@github:bldrs-ai/biovox-vxa#2b52e9c", { "dependencies": { "@bldrs-ai/voxgrid": "github:bldrs-ai/voxgrid#main" } }, "bldrs-ai-biovox-vxa-2b52e9c", "sha512-aoGXifFdQS0ffzC8VMsmx39hFJl0Yqvpark8ZYNLvk/kRz+0tqpfRzkxY5jNcZ9qwkwDSbTuklaGkvdg+NPZ5g=="],
+
+    "fsevents": ["fsevents@2.3.2", "", { "os": "darwin", "hasInstallScript": true }, "sha512-xiqMQR4xAeHTuB9uWm+fFRcIOgKBMiOBP+eXiyT7jsgVCq1bkVygt00oASowB7EdtpOHaaPgKt812P9ab+DDKA=="],
+
+    "playwright": ["playwright@1.56.1", "", { "dependencies": { "playwright-core": "1.56.1" }, "optionalDependencies": { "fsevents": "2.3.2" }, "bin": { "playwright": "cli.js" } }, "sha512-aFi5B0WovBHTEvpM3DzXTUaeN6eN0qWnTkKx4NQaH4Wvcmc153PdaY2UBdSYKaGYw+UyWXSVyxDUg5DoPEttjw=="],
+
+    "playwright-core": ["playwright-core@1.56.1", "", { "bin": { "playwright-core": "cli.js" } }, "sha512-hutraynyn31F+Bifme+Ps9Vq59hKuUCz7H1kDOcBs+2oGguKkWTU50bBWrtz34OUWmIwpBTWDxaRPXrIXkgvmQ=="],
+
+    "three": ["three@0.170.0", "", {}, "sha512-FQK+LEpYc0fBD+J8g6oSEyyNzjp+Q7Ks1C568WWaoMRLW+TkNNWmenWeGgJjV105Gd+p/2ql1ZcjYvNiPZBhuQ=="],
+  }
+}
